@@ -1,0 +1,3 @@
+- dynamic sku updates with static fallback
+- 21s alarm
+- online 2 offline alarm with explained message.
